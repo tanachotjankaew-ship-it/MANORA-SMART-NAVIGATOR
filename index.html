@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MANORA SMART NAVIGATOR</title>
+
+    <meta name="description" content="คู่มือท่องเที่ยว 14 จังหวัดภาคใต้ของประเทศไทย">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">✦</span>
+                MANORA
+                <span class="logo-sub">SMART NAVIGATOR</span>
+            </a>
+
+            <nav class="navigation">
+                <a href="#home">หน้าแรก</a>
+                <a href="#about">เกี่ยวกับเรา</a>
+                <a href="#provinces">จังหวัดภาคใต้</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="hero-label">
+                    SOUTHERN THAILAND TOURISM
+                </p>
+
+                <h1>
+                    MANORA
+                    <span>SMART NAVIGATOR</span>
+                </h1>
+
+                <div class="hero-line"></div>
+
+                <h2>
+                    เปิดประสบการณ์ท่องเที่ยว<br>
+                    สัมผัสเสน่ห์ 14 จังหวัดภาคใต้
+                </h2>
+
+                <p class="hero-description">
+                    ค้นพบสถานที่ท่องเที่ยว วัฒนธรรม
+                    และเรื่องราวอันงดงามของภาคใต้
+                    ผ่านคู่มือท่องเที่ยวอัจฉริยะ
+                </p>
+
+                <button id="exploreBtn" class="main-button">
+                    เริ่มต้นเดินทาง
+                    <span>→</span>
+                </button>
+
+            </div>
+
+            <div class="hero-decoration">
+                <span>✦</span>
+                <span>❖</span>
+                <span>✦</span>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about section-padding" id="about">
+
+            <div class="container">
+
+                <p class="section-label">
+                    ABOUT MANORA
+                </p>
+
+                <h2 class="section-title">
+                    เสน่ห์แห่งภาคใต้
+                </h2>
+
+                <p class="about-text">
+                    MANORA SMART NAVIGATOR
+                    เป็นคู่มือแนะนำการท่องเที่ยว
+                    ที่รวบรวมข้อมูลสถานที่ท่องเที่ยว
+                    จาก 14 จังหวัดภาคใต้ของประเทศไทย
+                    เพื่อส่งเสริมการเรียนรู้และประชาสัมพันธ์
+                    แหล่งท่องเที่ยวในท้องถิ่น
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROVINCES SECTION -->
+        <section class="provinces section-padding" id="provinces">
+
+            <div class="container">
+
+                <p class="section-label">
+                    EXPLORE SOUTHERN THAILAND
+                </p>
+
+                <h2 class="section-title">
+                    เลือกจังหวัดที่ต้องการเดินทาง
+                </h2>
+
+                <p class="section-description">
+                    เลือกจังหวัดเพื่อค้นพบสถานที่ท่องเที่ยวที่น่าสนใจ
+                </p>
+
+                <div id="provinceList" class="province-grid">
+
+                    <!-- JavaScript จะนำข้อมูลจังหวัดมาแสดงตรงนี้ -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ATTRACTION DETAILS -->
+        <section id="attractionView" class="section-padding" hidden>
+
+            <div class="container">
+
+                <button id="backBtn" class="back-button">
+                    ← กลับไปหน้าจังหวัด
+                </button>
+
+                <h2 id="provinceHeading" class="section-title"></h2>
+
+                <div id="attractionList" class="province-grid">
+
+                    <!-- JavaScript จะแสดงสถานที่ท่องเที่ยวตรงนี้ -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <div class="container">
+
+                <h2>MANORA SMART NAVIGATOR</h2>
+
+                <p>
+                    Discover the Beauty of Southern Thailand
+                </p>
+
+                <p class="copyright">
+                    © 2026 MANORA SMART NAVIGATOR
+                </p>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
