@@ -1,4 +1,9 @@
 
+/* =====================================
+   MANORA SMART NAVIGATOR
+   SOUTHERN THAILAND TOURISM WEBSITE
+===================================== */
+
 /* ===== GENERAL ===== */
 * {
     margin: 0;
@@ -71,7 +76,7 @@ body {
     color: white;
     text-decoration: none;
     font-weight: bold;
-    transition: color 0.2s;
+    transition: 0.25s;
 }
 
 .navigation a:hover {
@@ -81,41 +86,48 @@ body {
 /* ===== HERO COVER ===== */
 .hero {
     position: relative;
+    width: 100%;
     min-height: 650px;
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
+    padding: 70px 7%;
+    background: #073b52;
     color: white;
     text-align: center;
-    padding: 90px 7%;
-    background: #073b52;
 }
 
 .hero-image {
     position: absolute;
     inset: 0;
+    z-index: 0;
     width: 100%;
     height: 100%;
+    display: block;
     object-fit: cover;
-    object-position: center;
+    object-position: center center;
 }
 
 .hero-overlay {
     position: absolute;
     inset: 0;
+    z-index: 1;
     background: linear-gradient(
         90deg,
-        rgba(3, 28, 43, 0.82),
-        rgba(3, 28, 43, 0.35)
+        rgba(3, 28, 43, 0.05),
+        rgba(3, 28, 43, 0.20),
+        rgba(3, 28, 43, 0.10)
     );
 }
 
 .hero-content {
     position: relative;
     z-index: 2;
-    width: 100%;
-    max-width: 850px;
+    width: 55%;
+    max-width: 750px;
+    margin-left: 25%;
+    text-align: center;
 }
 
 .hero-label {
@@ -128,9 +140,9 @@ body {
 
 .hero h1 {
     color: #fff2c7;
-    font-size: clamp(36px, 6vw, 68px);
-    line-height: 1.15;
-    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
+    font-size: clamp(36px, 5vw, 65px);
+    line-height: 1.2;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.7);
 }
 
 .hero h1 span {
@@ -150,6 +162,7 @@ body {
     color: white;
     font-size: clamp(23px, 3vw, 34px);
     margin-bottom: 15px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
 }
 
 .hero-description {
@@ -157,6 +170,7 @@ body {
     margin: 0 auto 30px;
     font-size: 17px;
     color: #fff9e9;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
 }
 
 /* ===== BUTTON ===== */
@@ -183,7 +197,7 @@ button:hover {
     margin-left: 10px;
 }
 
-/* ===== SECTIONS ===== */
+/* ===== GENERAL SECTIONS ===== */
 .section-padding {
     padding: 75px 0;
 }
@@ -210,6 +224,7 @@ button:hover {
     margin-bottom: 25px;
 }
 
+/* ===== ABOUT ===== */
 .about {
     text-align: center;
     background: #fffaf0;
@@ -306,6 +321,7 @@ button:hover {
 
 .detail-container h2 {
     margin-top: 20px;
+    color: #073b52;
 }
 
 .detail-container h3 {
@@ -353,6 +369,22 @@ button:hover {
     opacity: 0.8;
 }
 
+/* ===== TABLET ===== */
+@media (max-width: 900px) {
+    .hero {
+        min-height: 560px;
+    }
+
+    .hero-content {
+        width: 60%;
+        margin-left: 25%;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+}
+
 /* ===== MOBILE ===== */
 @media (max-width: 600px) {
     .nav-container {
@@ -367,20 +399,29 @@ button:hover {
 
     .hero {
         min-height: 520px;
-        padding: 65px 6%;
+        padding: 50px 5%;
     }
 
-    .hero-overlay {
-        background: rgba(3, 28, 43, 0.62);
+    .hero-image {
+        object-position: 35% center;
+    }
+
+    .hero-content {
+        width: 65%;
+        margin-left: 30%;
+    }
+
+    .hero h1 {
+        font-size: clamp(25px, 7vw, 38px);
     }
 
     .hero-label {
-        font-size: 11px;
+        font-size: 10px;
         letter-spacing: 2px;
     }
 
     .hero-description {
-        font-size: 15px;
+        font-size: 14px;
     }
 
     .section-padding {
