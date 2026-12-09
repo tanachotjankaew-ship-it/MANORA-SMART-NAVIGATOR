@@ -1,12 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>MANORA SMART NAVIGATOR</title>
+    <meta name="description" content="MANORA SMART NAVIGATOR คู่มือท่องเที่ยว 14 จังหวัดภาคใต้">
 
-    <meta name="description" content="คู่มือท่องเที่ยว 14 จังหวัดภาคใต้ของประเทศไทย">
+    <meta name="theme-color" content="#073b52">
+
+    <title>MANORA SMART NAVIGATOR</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -19,7 +22,7 @@
     <header class="header">
         <div class="container nav-container">
 
-            <a href="#" class="logo">
+            <a href="#home" class="logo">
                 <span class="logo-icon">✦</span>
                 MANORA
                 <span class="logo-sub">SMART NAVIGATOR</span>
@@ -35,10 +38,18 @@
     </header>
 
 
-    <!-- HERO SECTION -->
+    <!-- HERO / หน้าปก -->
     <main>
 
         <section class="hero" id="home">
+
+            <img
+                src="images/manora-cover.png"
+                alt="มโนราห์และสถานที่ท่องเที่ยวภาคใต้"
+                class="hero-image"
+            >
+
+            <div class="hero-overlay"></div>
 
             <div class="hero-content">
 
@@ -54,33 +65,27 @@
                 <div class="hero-line"></div>
 
                 <h2>
-                    เปิดประสบการณ์ท่องเที่ยว<br>
-                    สัมผัสเสน่ห์ 14 จังหวัดภาคใต้
+                    เที่ยวทั่วภาคใต้<br>
+                    ไปได้ทุกที่ อย่างสมาร์ท
                 </h2>
 
                 <p class="hero-description">
-                    ค้นพบสถานที่ท่องเที่ยว วัฒนธรรม
-                    และเรื่องราวอันงดงามของภาคใต้
-                    ผ่านคู่มือท่องเที่ยวอัจฉริยะ
+                    ค้นพบเสน่ห์ของ 14 จังหวัดภาคใต้
+                    ทั้งวัฒนธรรม ทะเล ธรรมชาติ
+                    และสถานที่ท่องเที่ยวที่น่าสนใจ
                 </p>
 
-                <button id="exploreBtn" class="main-button">
-                    เริ่มต้นเดินทาง
+                <button type="button" id="exploreBtn" class="main-button">
+                    เริ่มสำรวจ
                     <span>→</span>
                 </button>
 
             </div>
 
-            <div class="hero-decoration">
-                <span>✦</span>
-                <span>❖</span>
-                <span>✦</span>
-            </div>
-
         </section>
 
 
-        <!-- ABOUT SECTION -->
+        <!-- ABOUT -->
         <section class="about section-padding" id="about">
 
             <div class="container">
@@ -99,7 +104,8 @@
                     ที่รวบรวมข้อมูลสถานที่ท่องเที่ยว
                     จาก 14 จังหวัดภาคใต้ของประเทศไทย
                     เพื่อส่งเสริมการเรียนรู้และประชาสัมพันธ์
-                    แหล่งท่องเที่ยวในท้องถิ่น
+                    แหล่งท่องเที่ยว วัฒนธรรม
+                    และความงดงามของท้องถิ่น
                 </p>
 
             </div>
@@ -107,7 +113,7 @@
         </section>
 
 
-        <!-- PROVINCES SECTION -->
+        <!-- PROVINCES -->
         <section class="provinces section-padding" id="provinces">
 
             <div class="container">
@@ -126,7 +132,7 @@
 
                 <div id="provinceList" class="province-grid">
 
-                    <!-- JavaScript จะนำข้อมูลจังหวัดมาแสดงตรงนี้ -->
+                    <!-- JavaScript แสดงข้อมูลจังหวัดจาก Google Sheets -->
 
                 </div>
 
@@ -140,7 +146,7 @@
 
             <div class="container">
 
-                <button id="backBtn" class="back-button">
+                <button type="button" id="backBtn" class="back-button">
                     ← กลับไปหน้าจังหวัด
                 </button>
 
@@ -148,7 +154,7 @@
 
                 <div id="attractionList" class="province-grid">
 
-                    <!-- JavaScript จะแสดงสถานที่ท่องเที่ยวตรงนี้ -->
+                    <!-- JavaScript แสดงสถานที่ท่องเที่ยว -->
 
                 </div>
 

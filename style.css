@@ -12,180 +12,257 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background: #fffaf2;
-    color: #3b2b20;
-    line-height: 1.6;
+    background: #fffaf0;
+    color: #263b43;
+    line-height: 1.7;
 }
 
-/* ===== HEADER ===== */
-header {
-    background: #6b2f25;
-    color: white;
-    padding: 18px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
+[hidden] {
+    display: none !important;
 }
 
-header h2 {
-    font-size: 22px;
-}
-
-nav {
-    display: flex;
-    gap: 22px;
-    flex-wrap: wrap;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-nav a:hover {
-    color: #ffd88a;
-}
-
-/* ===== HERO ===== */
-.hero {
-    min-height: 430px;
-    padding: 80px 8%;
-    background: linear-gradient(135deg, #8d4936, #d59b55);
-    color: white;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-}
-
-.hero h1 {
-    font-size: 42px;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    max-width: 700px;
-    margin-bottom: 25px;
-}
-
-.hero button,
-button {
-    background: #f4c66a;
-    color: #4a2c20;
-    border: none;
-    padding: 12px 25px;
-    border-radius: 25px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.hero button:hover,
-button:hover {
-    background: #ffe09a;
-}
-
-/* ===== SECTIONS ===== */
-section {
-    padding: 55px 8%;
-}
-
-section h2 {
-    color: #71392b;
-    text-align: center;
-    margin-bottom: 25px;
-    font-size: 28px;
-}
-
-#about {
-    text-align: center;
-    max-width: 1000px;
+.container {
+    width: min(1120px, 90%);
     margin: auto;
 }
 
-#about p {
+/* ===== HEADER ===== */
+.header {
+    position: relative;
+    z-index: 10;
+    background: #073b52;
+    color: white;
+    padding: 16px 5%;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: #f5d58a;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo-icon {
+    color: #f5d58a;
+}
+
+.logo-sub {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.navigation {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.navigation a:hover {
+    color: #f5d58a;
+}
+
+/* ===== HERO COVER ===== */
+.hero {
+    position: relative;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: white;
+    text-align: center;
+    padding: 90px 7%;
+    background: #073b52;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(3, 28, 43, 0.82),
+        rgba(3, 28, 43, 0.35)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 850px;
+}
+
+.hero-label {
+    color: #f5d58a;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    color: #fff2c7;
+    font-size: clamp(36px, 6vw, 68px);
+    line-height: 1.15;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
+}
+
+.hero h1 span {
+    display: block;
+    font-size: 0.62em;
+    letter-spacing: 4px;
+}
+
+.hero-line {
+    width: 100px;
+    height: 3px;
+    background: #eac46e;
+    margin: 25px auto;
+}
+
+.hero h2 {
+    color: white;
+    font-size: clamp(23px, 3vw, 34px);
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 0 auto 30px;
     font-size: 17px;
+    color: #fff9e9;
+}
+
+/* ===== BUTTON ===== */
+.main-button,
+button {
+    border: none;
+    border-radius: 35px;
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #f8df9b, #d9a943);
+    color: #173b48;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.main-button:hover,
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.2);
+}
+
+.main-button span {
+    margin-left: 10px;
+}
+
+/* ===== SECTIONS ===== */
+.section-padding {
+    padding: 75px 0;
+}
+
+.section-label {
+    color: #b38a3c;
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    color: #073b52;
+    text-align: center;
+    font-size: clamp(25px, 4vw, 34px);
+    margin-bottom: 22px;
+}
+
+.section-description {
+    text-align: center;
+    color: #65747a;
+    margin-bottom: 25px;
+}
+
+.about {
+    text-align: center;
+    background: #fffaf0;
+}
+
+.about-text {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 2;
 }
 
 /* ===== PROVINCES ===== */
+.provinces {
+    background: #eef6f5;
+}
+
 #provinceList,
 #attractionList {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-    margin-top: 25px;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+    gap: 24px;
+    margin-top: 30px;
 }
 
+/* ===== CARDS ===== */
 .province-card,
 .attraction-card {
     background: white;
-    border-radius: 14px;
+    border: 1px solid #e7e1d3;
+    border-radius: 17px;
     padding: 22px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.09);
+    box-shadow: 0 5px 18px rgba(7, 59, 82, 0.08);
     cursor: pointer;
-    transition: transform 0.2s, box-shadow 0.2s;
+    transition: transform 0.25s, box-shadow 0.25s;
 }
 
 .province-card:hover,
 .attraction-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.15);
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(7, 59, 82, 0.15);
 }
 
 .province-card h3,
 .attraction-card h3 {
-    color: #81432e;
+    color: #07536b;
     margin-bottom: 8px;
 }
 
-/* ===== ATTRACTION DETAILS ===== */
-#attractionView {
-    background: #fff2dc;
-}
-
-#backBtn {
-    margin-bottom: 20px;
-}
-
-/* ===== FOOTER ===== */
-footer {
-    background: #4b2922;
-    color: white;
-    text-align: center;
-    padding: 22px;
-}
-
-/* ===== MOBILE ===== */
-@media (max-width: 600px) {
-    header {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    nav {
-        justify-content: center;
-        gap: 14px;
-    }
-
-    .hero {
-        min-height: 350px;
-        padding: 55px 6%;
-    }
-
-    .hero h1 {
-        font-size: 30px;
-    }
-
-    section {
-        padding: 40px 6%;
-    }
-}
-
-/* ปรับขนาดรูปภาพสถานที่ท่องเที่ยวให้เท่ากัน */
+/* ===== CARD IMAGES ===== */
 #attractionList img,
 #provinceList img {
     width: 100%;
@@ -193,5 +270,133 @@ footer {
     object-fit: cover;
     display: block;
     border-radius: 12px;
+    margin-bottom: 14px;
 }
 
+/* ===== ATTRACTION PAGE ===== */
+#attractionView {
+    background: #f2f8f6;
+    min-height: 70vh;
+}
+
+#provinceHeading {
+    margin-bottom: 25px;
+}
+
+#backBtn {
+    margin-bottom: 20px;
+    background: #073b52;
+    color: white;
+}
+
+/* ===== DETAIL PAGE ===== */
+#detailView {
+    background: #fffaf0;
+    min-height: 70vh;
+}
+
+.detail-container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.detail-container h2 {
+    margin-top: 20px;
+}
+
+.detail-container h3 {
+    color: #07536b;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+.detail-container p {
+    margin-bottom: 12px;
+}
+
+.detail-container img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
+    margin: 20px 0;
+}
+
+.detail-container a {
+    display: inline-block;
+    color: #07536b;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #073b52;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.footer h2 {
+    color: #f5d58a;
+    margin-bottom: 8px;
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+    .nav-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navigation {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 65px 6%;
+    }
+
+    .hero-overlay {
+        background: rgba(3, 28, 43, 0.62);
+    }
+
+    .hero-label {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .section-padding {
+        padding: 50px 0;
+    }
+
+    #provinceList,
+    #attractionList {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-container {
+        padding: 18px;
+    }
+
+    .detail-container img {
+        height: 260px;
+    }
+}
