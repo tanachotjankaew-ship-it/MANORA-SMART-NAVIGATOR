@@ -6,13 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description" content="MANORA SMART NAVIGATOR คู่มือท่องเที่ยว 14 จังหวัดภาคใต้">
-
     <meta name="theme-color" content="#073b52">
 
     <title>MANORA SMART NAVIGATOR</title>
 
     <link rel="stylesheet" href="style.css">
-
     <script src="script.js" defer></script>
 </head>
 
@@ -21,7 +19,6 @@
     <!-- HEADER -->
     <header class="header">
         <div class="container nav-container">
-
             <a href="#home" class="logo">
                 <span class="logo-icon">✦</span>
                 MANORA
@@ -33,18 +30,16 @@
                 <a href="#about">เกี่ยวกับเรา</a>
                 <a href="#provinces">จังหวัดภาคใต้</a>
             </nav>
-
         </div>
     </header>
 
-
-    <!-- HERO / หน้าปก -->
     <main>
 
+        <!-- HERO -->
         <section class="hero" id="home">
 
             <img
-                src="manora-cover.png"
+                src="images/manora-cover.png"
                 alt="มโนราห์และสถานที่ท่องเที่ยวภาคใต้"
                 class="hero-image"
             >
@@ -75,24 +70,29 @@
                     และสถานที่ท่องเที่ยวที่น่าสนใจ
                 </p>
 
-                <button type="button" id="exploreBtn" class="main-button">
-                    เริ่มสำรวจ
-                    <span>→</span>
-                </button>
+                <!-- ปุ่มสองปุ่มอยู่ติดกัน -->
+                <div class="hero-actions">
+
+                    <button type="button" id="exploreBtn" class="main-button">
+                        เริ่มสำรวจ
+                        <span>→</span>
+                    </button>
+
+                    <a href="manora-learning.html" class="main-button learning-main-button">
+                        เรียนรู้มโนราห์
+                        <span>→</span>
+                    </a>
+
+                </div>
 
             </div>
-
         </section>
-
 
         <!-- ABOUT -->
         <section class="about section-padding" id="about">
-
             <div class="container">
 
-                <p class="section-label">
-                    ABOUT MANORA
-                </p>
+                <p class="section-label">ABOUT MANORA</p>
 
                 <h2 class="section-title">
                     เสน่ห์แห่งภาคใต้
@@ -109,13 +109,10 @@
                 </p>
 
             </div>
-
         </section>
-
 
         <!-- PROVINCES -->
         <section class="provinces section-padding" id="provinces">
-
             <div class="container">
 
                 <p class="section-label">
@@ -131,19 +128,14 @@
                 </p>
 
                 <div id="provinceList" class="province-grid">
-
                     <!-- JavaScript แสดงข้อมูลจังหวัดจาก Google Sheets -->
-
                 </div>
 
             </div>
-
         </section>
-
 
         <!-- ATTRACTION DETAILS -->
         <section id="attractionView" class="section-padding" hidden>
-
             <div class="container">
 
                 <button type="button" id="backBtn" class="back-button">
@@ -153,19 +145,57 @@
                 <h2 id="provinceHeading" class="section-title"></h2>
 
                 <div id="attractionList" class="province-grid">
-
                     <!-- JavaScript แสดงสถานที่ท่องเที่ยว -->
-
                 </div>
 
             </div>
-
         </section>
 
+        <!-- MANORA CULTURE LEARNING -->
+        <section class="culture-section" id="manora-learning">
+            <div class="container">
+
+                <p class="section-label">LEARN MANORA CULTURE</p>
+
+                <h2 class="section-title">
+                    เรียนรู้ศิลปวัฒนธรรมมโนราห์
+                </h2>
+
+                <p class="section-description">
+                    สัมผัสเสน่ห์ของศิลปะการแสดงพื้นบ้านภาคใต้
+                    เรียนรู้ประวัติ ท่ารำ เครื่องดนตรี และเครื่องแต่งกาย
+                    เพื่อร่วมสืบสานมรดกทางวัฒนธรรมไทย
+                </p>
+
+                <div class="culture-card">
+
+                    <img
+                        src="images/manora-cover.png"
+                        alt="ศิลปวัฒนธรรมมโนราห์"
+                        class="culture-image"
+                    >
+
+                    <div class="culture-content">
+
+                        <h3>เปิดโลกแห่งมโนราห์</h3>
+
+                        <p>
+                            เรียนรู้ประวัติความเป็นมาของมโนราห์
+                            ท่ารำทั้ง 12 ท่า เครื่องดนตรี
+                            เครื่องแต่งกาย และภูมิปัญญาท้องถิ่น
+                        </p>
+
+                        <a href="manora-learning.html" class="culture-button">
+                            เรียนรู้มโนราห์ →
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- FOOTER -->
         <footer class="footer">
-
             <div class="container">
 
                 <h2>MANORA SMART NAVIGATOR</h2>
@@ -179,7 +209,6 @@
                 </p>
 
             </div>
-
         </footer>
 
     </main>

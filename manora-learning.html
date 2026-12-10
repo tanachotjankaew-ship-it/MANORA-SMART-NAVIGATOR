@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANORA LEARNING | เรียนรู้ศิลปะมโนราห์</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .pose-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            margin-top: 30px;
+        }
+
+        .pose-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.09);
+        }
+
+        .pose-visual {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            overflow: hidden;
+            background: #eee;
+        }
+
+        .pose-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .pose-info {
+            padding: 16px;
+            text-align: center;
+        }
+
+        .pose-number {
+            color: #b58a36;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .pose-info h3 {
+            margin: 8px 0;
+            color: #182b49;
+        }
+
+        .pose-info p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .learning-content {
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        .learning-section {
+            margin: 55px 0;
+        }
+
+        .learning-section h2 {
+            color: #182b49;
+            margin-bottom: 18px;
+        }
+
+        .learning-section p {
+            line-height: 1.9;
+        }
+
+        .source-box {
+            background: #f5f1e8;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 800px) {
+            .pose-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .pose-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <h1>MANORA SMART NAVIGATOR</h1>
+        <nav>
+            <a href="index.html">หน้าหลัก</a>
+            <a href="manora-learning.html">เรียนรู้มโนราห์</a>
+        </nav>
+    </div>
+</header>
+
+<section class="learning-hero">
+    <div class="learning-content">
+        <h1>MANORA LEARNING</h1>
+        <h2>เรียนรู้ศิลปะการแสดงมโนราห์</h2>
+        <p>
+            ทำความรู้จักกับศิลปะการแสดงพื้นบ้านภาคใต้
+            ผ่านประวัติความเป็นมา ท่ารำ เครื่องแต่งกาย
+            และเครื่องดนตรีที่เป็นเอกลักษณ์
+        </p>
+    </div>
+</section>
+
+<main class="learning-content">
+
+    <section class="learning-section">
+        <h2>ประวัติความเป็นมาของมโนราห์</h2>
+        <p>
+            มโนราห์ หรือ โนรา เป็นศิลปะการแสดงพื้นบ้านที่สำคัญ
+            ของภาคใต้ มีเอกลักษณ์ด้านการร่ายรำ การขับร้อง
+            การแต่งกาย และการใช้เครื่องดนตรีประกอบการแสดง
+            สืบทอดจากครูสู่ศิษย์และชุมชนมาอย่างยาวนาน
+        </p>
+        <p>
+            มโนราห์ได้รับการขึ้นทะเบียนเป็นรายการตัวแทน
+            มรดกวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติ
+            โดย UNESCO เมื่อวันที่ 15 ธันวาคม พ.ศ. 2564
+        </p>
+    </section>
+
+    <section class="learning-section">
+        <h2>ท่าครู 12 ท่า</h2>
+
+        <p>
+            เนื้อหาในส่วนนี้นำเสนอท่าครู 12 ท่า
+            ตามรายชื่อที่กำหนดในแหล่งข้อมูลของโนราสมชัย ดาวรุ่ง
+            ซึ่งได้รับการถ่ายทอดจากอาจารย์สุพัฒน์ นาคเสน
+            และสืบสายการถ่ายทอดจากโนรายก ชูบัว ศิลปินแห่งชาติ
+        </p>
+
+        <div class="pose-grid">
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/01.jpg" alt="ท่าเทพพนม">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 01</span>
+                    <h3>ท่าเทพพนม</h3>
+                    <p>ชื่อท่าสื่อถึงการประนมมือแสดงความเคารพหรือการไหว้ครูและสิ่งศักดิ์สิทธิ์ เป็นคำอธิบายจากชื่อท่า ไม่ใช่คำแปลท่ารำอย่างเป็นทางการ</p>
+                </div>
+            </div>
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/02.jpg" alt="ท่าพรหมเทวะ">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 02</span>
+                    <h3>ท่าพรหมเทวะ</h3>
+                    <p>ชื่อท่ากล่าวถึงพรหมและเทวะ จึงชวนให้นึกถึงความศักดิ์สิทธิ์และการเคารพบูชา เป็นการอธิบายจากชื่อท่า</p>
+                </div>
+            </div>
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/03.jpg" alt="ท่าเขาควาย">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 03</span>
+                    <h3>ท่าเขาควาย</h3>
+                    <p>ชื่อท่าชวนให้นึกถึงรูปทรงโค้งคล้ายเขาควาย ทั้งนี้ไม่ใช่คำอธิบายรูปแบบการวางมือหรือท่าทางอย่างเป็นทางการ</p>
+                </div>
+            </div>
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/04.jpg" alt="ท่าชูชาย">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 04</span>
+                    <h3>ท่าชูชาย</h3>
+                    <p>คำว่า “ชู” ในชื่อท่าชวนให้นึกถึงการยกหรือชูท่าทาง ส่วนความหมายเฉพาะของท่านี้ควรยืนยันกับครูโนรา</p>
+                </div>
+            </div>
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/05.jpg" alt="ท่าสอดสร้อย">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 05</span>
+                    <h3>ท่าสอดสร้อย</h3>
+                    <p>ชื่อท่าชวนให้นึกถึงการสอดหรือร้อยเครื่องประดับและสายสร้อย เป็นคำอธิบายตามถ้อยคำในชื่อท่า</p>
+                </div>
+            </div>
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/06.jpg" alt="ท่าพวงมาลัย">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 06</span>
+                    <h3>ท่าพวงมาลัย</h3>
+                    <p>ชื่อท่าเชื่อมโยงกับพวงมาลัย ซึ่งเป็นสัญลักษณ์ของการมอบความเคารพและการต้อนรับ</p>
+                </div>
+            </div>
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/07.jpg" alt="ท่าร้อยมาลัย">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 07</span>
+                    <h3>ท่าร้อยมาลัย</h3>
+                    <p>ชื่อท่าชวนให้นึกถึงการร้อยดอกไม้เป็นมาลัย สื่อถึงความประณีตและการจัดเรียงอย่างงดงาม</p>
+                </div>
+            </div>
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/08.jpg" alt="ท่าโคมเวียน">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 08</span>
+                    <h3>ท่าโคมเวียน</h3>
+                    <p>ชื่อท่าชวนให้นึกถึงโคมไฟที่เคลื่อนเวียนเป็นวง เป็นการตีความจากชื่อ ไม่ใช่คำอธิบายท่ารำที่ยืนยันแล้ว</p>
+                </div>
+            </div>
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/09.jpg" alt="ท่าผาลาเพียงไหล่">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 09</span>
+                    <h3>ท่าผาลาเพียงไหล่</h3>
+                    <p>ชื่อท่ามีคำว่า “เพียงไหล่” จึงชวนให้นึกถึงการจัดวางท่าทางในระดับไหล่ ความหมายเฉพาะควรสอบถามครูผู้ถ่ายทอด</p>
+                </div>
+            </div>
+                
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/10.jpg" alt="ท่ายูงฟ้อนหาง">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 10</span>
+                    <h3>ท่ายูงฟ้อนหาง</h3>
+                    <p>ชื่อท่าเปรียบกับนกยูงที่ร่ายรำและแผ่หาง สื่อถึงความอ่อนช้อยและความงามของการเคลื่อนไหว</p>
+                </div>
+            </div>
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/11.jpg" alt="ท่าชูสูงเสมอหน้า">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 11</span>
+                    <h3>ท่าชูสูงเสมอหน้า</h3>
+                    <p>ชื่อท่าบอกถึงการชูหรือยกท่าทางขึ้นในระดับเสมอใบหน้า เป็นคำอธิบายตามชื่อท่า</p>
+                </div>
+            </div>
+
+            <div class="pose-card">
+                <div class="pose-visual">
+                    <img src="images/12.jpg" alt="ท่ากินนรเลียบถ้ำ">
+                </div>
+                <div class="pose-info">
+                    <span class="pose-number">ท่าที่ 12</span>
+                    <h3>ท่ากินนรเลียบถ้ำ</h3>
+                    <p>ชื่อท่ากล่าวถึงกินนรและถ้ำ ชวนให้นึกถึงตัวละครในวรรณคดีที่เคลื่อนไหวผ่านบริเวณถ้ำ เป็นการอธิบายจากชื่อท่า</p>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="pose-note">
+            หมายเหตุ: คำอธิบายใต้ภาพเป็นการช่วยทำความเข้าใจจากชื่อท่าเท่านั้น
+            ไม่ใช่ความหมายหรือคำอธิบายท่ารำอย่างเป็นทางการ เนื่องจากรายละเอียดการถ่ายทอดอาจแตกต่างกันตามครูและสายการแสดง
+        </p>
+    </section>
+
+    <section class="learning-section">
+        <h2>เครื่องแต่งกายมโนราห์</h2>
+        <p>
+            เครื่องแต่งกายมโนราห์มีสีสันสดใสและประณีต แต่ละชิ้นช่วยสร้างเอกลักษณ์
+            ให้ผู้แสดง สามารถเรียนรู้ส่วนประกอบสำคัญได้จากการ์ดต่อไปนี้
+        </p>
+
+        <div class="instrument-grid costume-grid">
+            <article class="instrument-card">
+                <div class="instrument-symbol">📿</div>
+                <h3>ลูกปัด</h3>
+                <p>เครื่องประดับที่ร้อยเรียงเป็นลวดลายและสีสัน ใช้ตกแต่งเครื่องแต่งกายมโนราห์</p>
+            </article>
+
+            <article class="instrument-card">
+                <div class="instrument-symbol">👑</div>
+                <h3>เทริด</h3>
+                <p>เครื่องสวมศีรษะที่มีรูปทรงโดดเด่น เป็นส่วนสำคัญของเครื่องแต่งกายโนรา</p>
+            </article>
+
+            <article class="instrument-card">
+    <div class="costume-icon">🦢</div>
+    <h3>หางหงส์</h3>
+    <p>ส่วนประกอบด้านหลังของเครื่องแต่งกายมโนราห์ มีลักษณะคล้ายหางหงส์ ช่วยเพิ่มความสง่างามและความโดดเด่นให้กับผู้แสดง</p>
+</div>
+            </article>
+<article class="costume-card">
+    <div class="costume-icon">🪶</div>
+    <h3>เล็บโนรา</h3>
+    <p>เล็บโลหะยาวที่สวมปลายนิ้ว ช่วยเน้นความงามของมือและลีลาท่ารำ</p></div>
+</article>
+    </section>
+
+    <section class="learning-section">
+        <h2>เครื่องดนตรีประกอบการแสดง</h2>
+        <p>
+            เครื่องดนตรีช่วยกำหนดจังหวะ สร้างทำนอง และเสริมบรรยากาศให้การแสดง
+            โดยเครื่องดนตรีสำคัญที่พบในการแสดงโนรา ได้แก่
+        </p>
+
+        <div class="instrument-grid">
+            <article class="instrument-card">
+                <div class="instrument-symbol">🥁</div>
+                <h3>กลองโนรา</h3>
+                <p>ช่วยกำหนดจังหวะหลักและส่งสัญญาณในการแสดง</p>
+            </article>
+
+            <article class="instrument-card">
+                <div class="instrument-symbol">🪘</div>
+                <h3>ทับ</h3>
+                <p>เครื่องตีที่ช่วยขับเน้นจังหวะและลีลาของการร่ายรำ</p>
+            </article>
+
+            <article class="instrument-card">
+                <div class="instrument-symbol">🔔</div>
+                <h3>ฉิ่ง</h3>
+                <p>เครื่องตีโลหะที่ใช้กำกับจังหวะให้เกิดความสม่ำเสมอ</p>
+            </article>
+
+            <article class="instrument-card">
+                <div class="instrument-symbol">🎵</div>
+                <h3>โหม่ง</h3>
+                <p>เครื่องตีโลหะเสียงกังวาน ใช้เสริมจังหวะและเสียงประกอบ</p>
+            </article>
+
+            <article class="instrument-card">
+                <div class="instrument-symbol">🎶</div>
+                <h3>ปี่โนรา</h3>
+                <p>เครื่องเป่าที่ช่วยบรรเลงทำนองประกอบการแสดง</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="learning-section">
+        <h2>คุณค่าทางวัฒนธรรม</h2>
+        <p>
+            มโนราห์เป็นมรดกทางวัฒนธรรมที่สะท้อนภูมิปัญญา
+            ความเชื่อ วิถีชีวิต และอัตลักษณ์ของผู้คนในภาคใต้
+            การเรียนรู้และสืบทอดมโนราห์จึงเป็นส่วนหนึ่ง
+            ของการรักษาศิลปวัฒนธรรมให้คงอยู่ต่อไป
+        </p>
+    </section>
+
+    <section class="source-box">
+        <h2>แหล่งที่มาของข้อมูลและภาพ</h2>
+        <p>
+            ข้อมูลท่าครู 12 ท่า:
+            กระทู้ Dek-D เรื่อง โนราสมชัย ดาวรุ่ง
+            ท่าครู สายโนรายก ชูบัว ศิลปินแห่งชาติ
+        </p>
+
+        <p>
+            <a href="https://www.dek-d.com/board/knowledge/3938247/"
+               target="_blank" rel="noopener">
+                เปิดแหล่งข้อมูล Dek-D
+            </a>
+        </p>
+
+        <p>
+            ภาพประกอบท่ารำ: ภาพที่จัดเตรียมจากแหล่งข้อมูล
+            ดังกล่าวตามลำดับท่ารำ 01–12
+        </p>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>MANORA SMART NAVIGATOR</p>
+    <p>เรียนรู้และสืบสานศิลปวัฒนธรรมมโนราห์ภาคใต้</p>
+</footer>
+
+</body>
+</html>
